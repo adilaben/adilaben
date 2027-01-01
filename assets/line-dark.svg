@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="A pencil line drawing itself">
+<style>
+.l{stroke-dasharray:1170;stroke-dashoffset:1170;animation:d 6s cubic-bezier(.6,0,.2,1) infinite}
+.t{animation:m 6s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes d{0%{stroke-dashoffset:1170}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes m{0%{transform:translateX(0)}55%,85%{transform:translateX(1170px)}100%{transform:translateX(1170px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.l{animation:none;stroke-dashoffset:0}.t{animation:none;transform:translateX(1170px)}}
+</style>
+<line x1="4" y1="12" x2="1196" y2="12" stroke="#2A2A2D" stroke-width="2"/>
+<line class="l" x1="4" y1="12" x2="1174" y2="12" stroke="#F3F1EC" stroke-width="2" stroke-linecap="round"/>
+<polygon class="t" points="4,12 -14,4 -14,20" transform="translate(0 0)" fill="#7C93FF"/>
+</svg>
