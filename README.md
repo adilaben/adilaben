@@ -1,4 +1,4 @@
-<a href="https://www.adilaben.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png"><img src="assets/header-light.png" alt="Hi, I'm Aâdila Bendahou. Engineer by trade. Artist by eye. AI-fluent by choice." width="100%"></picture></a>
+<a href="https://www.adilaben.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png"><img src="assets/header-light.png" alt="Aâdila Bendahou, Software Engineer and Team Lead in Casablanca: Full-stack engineer, drawn to detail, fluent in AI." width="100%"></picture></a>
 
 <p align="center">
   <a href="https://www.adilaben.com"><img src="https://img.shields.io/badge/Portfolio-adilaben.com-2B4BFF?style=for-the-badge&labelColor=111111" alt="Portfolio"></a>
@@ -7,8 +7,7 @@
   <a href="mailto:contact@adilaben.com"><img src="https://img.shields.io/badge/Email-contact@adilaben.com-F3F1EC?style=for-the-badge&labelColor=111111" alt="Email"></a>
 </p>
 
-I'm a **full-stack software engineer** in Casablanca with **8+ years** of building and designing. I write the code, obsess over the UI and UX,
-and lead a team of **4–5 developers** in using AI to ship faster without lowering the bar. My background is in e-health, and I'm just as happy in a new field: I learn new domains quickly.
+I'm Aâdila Bendahou, a **full-stack software engineer** in Casablanca. I build complex products end to end, care about how they feel to use, and lead my team of **4–5 developers** in using AI to ship faster.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" alt="" width="100%"></picture>
 
@@ -20,7 +19,7 @@ and lead a team of **4–5 developers** in using AI to ship faster without lower
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.png"><img src="assets/now-light.png" alt="Currently: full-stack engineer and team lead on a Hospital Information System at Mibtech, shown with a sample patient overview screen" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.png"><img src="assets/now-light.png" alt="Currently at Mibtech, Casablanca, since 2023: full-stack engineer and team lead on a Hospital Information System. Shown with a sample patient overview screen." width="100%"></picture>
 
 <br>
 
@@ -43,7 +42,7 @@ Three apps I designed, built and shipped. All live, all free.
 
 <br>
 
-<a href="https://www.adilaben.com/#art"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art-dark.png"><img src="assets/art-light.png" alt="My hobby is my edge: graphite portrait, coloured-pencil owl, vector characters and a GEN-X NFT character, all drawn by Aâdila" width="100%"></picture></a>
+<a href="https://www.adilaben.com/#art"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art-dark.png"><img src="assets/art-light.png" alt="From sketch to screen: drawing is where my design eye comes from. Charcoal and graphite portraits, NFT characters, a coloured-pencil owl, flat vector characters and colouring pages, all drawn by Aâdila." width="100%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" alt="" width="100%"></picture>
 
