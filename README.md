@@ -30,11 +30,16 @@ and lead a team of **4–5 developers** in using AI to ship faster without lower
 
 ### ◇ Side projects
 
-<p>
-<a href="https://github.com/adilaben/moviecatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-0-dark.png"><img src="assets/project-0-light.png" alt="MovieCatch: Search the movies you love, with an AI voice assistant. (React · Redux Toolkit · Material UI · Alan AI)" width="49%"></picture></a> <a href="https://github.com/adilaben/JobTrove"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.png"><img src="assets/project-1-light.png" alt="JobTrove: A mobile app to find your dream job. (React Native · Expo · RapidAPI)" width="49%"></picture></a>
-<a href="https://github.com/adilaben/social_media_MERN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.png"><img src="assets/project-2-light.png" alt="Sociophilia: A full-stack social network: accounts, posts and interactions. (MongoDB · Express · React · Node · JWT)" width="49%"></picture></a> <a href="https://github.com/adilaben/e-commerce_sanity_stripe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.png"><img src="assets/project-3-light.png" alt="E-commerce store: A modern full-stack shop with Stripe payments. (Next.js · Sanity · Stripe)" width="49%"></picture></a>
-<a href="https://github.com/adilaben/nft_marketplace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.png"><img src="assets/project-4-light.png" alt="NFT Marketplace: A modern mobile NFT marketplace. (React Native · Expo)" width="49%"></picture></a> <a href="https://github.com/adilaben/gitbook-react"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-5-dark.png"><img src="assets/project-5-light.png" alt="GitBook: Look up any GitHub user's profile and repositories. (React · GitHub API)" width="49%"></picture></a>
-</p>
+Three apps I designed, built and shipped. All live, all free.
+
+<a href="https://folkpack.adilaben.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/side-folkpack-dark.png"><img src="assets/side-folkpack-light.png" alt="Folkpack, a design tool: placeholder avatar packs for your app. People, kids, animals and robots in 5 art styles, drawn in code. JavaScript, SVG, no dependencies." width="100%"></picture></a>
+<p align="right"><sub><a href="https://folkpack.adilaben.com">Open Folkpack</a> · <a href="https://github.com/adilaben/folkpack">Source code</a></sub></p>
+<a href="https://layoutlab.adilaben.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/side-layoutlab-dark.png"><img src="assets/side-layoutlab-light.png" alt="Layout Lab, a learning platform: make CSS layout finally click. 39 interactive lessons, 30 challenges with a certificate, and a studio that writes the code. Next.js, TypeScript, React, CSS." width="100%"></picture></a>
+<p align="right"><sub><a href="https://layoutlab.adilaben.com">Open Layout Lab</a> · <a href="https://github.com/adilaben/css-layout">Source code</a></sub></p>
+<a href="https://floatvideo.adilaben.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/side-floatvideo-dark.png"><img src="assets/side-floatvideo-light.png" alt="Universal Floating Video, a browser extension: keep the video, lose the tab. Pops any video into a floating picture-in-picture player. JavaScript, Manifest V3, Chrome and Edge." width="100%"></picture></a>
+<p align="right"><sub><a href="https://floatvideo.adilaben.com">Open Floating Video</a> · <a href="https://github.com/adilaben/universal-floating-video">Source code</a></sub></p>
+
+<sub>Earlier and smaller projects: [all repositories](https://github.com/adilaben?tab=repositories).</sub>
 
 <br>
 
